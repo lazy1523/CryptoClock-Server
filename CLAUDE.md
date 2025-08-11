@@ -1,0 +1,27 @@
+这是一个IOS APP的服务端，主要用于管理IOS的广告开关、订阅，广告内容等功能
+该APP是一个工具类型的APP，广告是APP底部从右到左平滑滚动的文字广告
+
+这个架构是使用nestjs-boilerplate 构建的，不需要权限管理，只需要一个管理员账号
+数据库使用Postgresql
+本地数据库连接方式
+DATABASE_TYPE=postgres
+DATABASE_HOST=192.168.215.2
+DATABASE_PORT=5432
+DATABASE_USERNAME=postgres
+DATABASE_PASSWORD=000000
+DATABASE_NAME=CryptoClock
+DATABASE_SYNCHRONIZE=true
+DATABASE_MAX_CONNECTIONS=100
+DATABASE_SSL_ENABLED=false
+DATABASE_REJECT_UNAUTHORIZED=false
+DATABASE_CA=
+DATABASE_KEY=
+DATABASE_CERT=
+DATABASE_URL=
+
+
+
+
+
+
+
